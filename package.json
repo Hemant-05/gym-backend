@@ -2,7 +2,6 @@
   "name": "gym-manager",
   "private": true,
   "version": "0.1.0",
-  "workspaces": ["api"],
   "scripts": {
     "api:dev": "npm --workspace api run dev",
     "api:build": "npm --workspace api run build",
